@@ -1,14 +1,13 @@
 from abc import ABC, abstractmethod
-
+from typing import List, Dict
 
 class BaseProvider(ABC):
     def __init__(self, config: dict):
         self.config = config
         self.auto_list_models = config.get("auto_list_models", False)
-        # ... existing initialization ...
 
     @abstractmethod
-    def list_models(self) -> List[str]:
+    async def list_models(self) -> List[str]:
         """List models available from this provider.
         
         If auto_list_models is True, should return all available models.
@@ -17,6 +16,6 @@ class BaseProvider(ABC):
         pass
 
     @abstractmethod
-    def get_model_info(self, model_name: str) -> dict:
-        # ... existing method ...
+    async def get_model_info(self, model_name: str) -> dict:
+        """Get detailed information about a specific model."""
         pass
