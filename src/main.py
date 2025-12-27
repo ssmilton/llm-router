@@ -36,7 +36,7 @@ async def chat_completions(
         await verify_api_key(authorization)
 
     try:
-        provider, provider_model_id = router.resolve_model(request.model)
+        provider, provider_model_id = await router.resolve_model(request.model)
 
         params = {
             "temperature": request.temperature,
@@ -100,7 +100,7 @@ async def chat_completions(
 
 @app.get("/v1/models")
 async def list_models():
-    models = router.list_models()
+    models = await router.list_models()
     return {"object": "list", "data": models}
 
 

@@ -30,7 +30,7 @@ OpenAI-compatible router built with FastAPI to consolidate multiple LLM provider
    curl -X POST http://localhost:8000/v1/chat/completions \
      -H "Content-Type: application/json" \
      -d '{
-       "model": "gpt-4",
+       "model": "qwen2.5-coder",
        "messages": [{"role": "user", "content": "Hello!"}]
      }'
    ```
@@ -39,4 +39,3 @@ OpenAI-compatible router built with FastAPI to consolidate multiple LLM provider
 Build and run with Docker Compose:
 ```bash
 docker-compose up --build
-```
