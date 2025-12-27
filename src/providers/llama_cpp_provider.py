@@ -2,6 +2,7 @@ import os
 from typing import List
 import logging
 from pathlib import Path
+from .base import BaseProvider
 
 logger = logging.getLogger(__name__)
 

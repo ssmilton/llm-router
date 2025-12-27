@@ -72,10 +72,10 @@ providers:
         aliases: ["qwen3-max"]
       - name: "openrouter/claude-sonnet-4-5"
         provider_model_id: "anthropic/claude-sonnet-4.5"
-        aliases: ["claude-sonnet-4-5"]
+        aliases: ["or-claude-sonnet-4-5"]
       - name: "openrouter/claude-haiku-4-5"
         provider_model_id: "anthropic/claude-haiku-4.5"
-        aliases: ["claude-haiku-4-5"]
+        aliases: ["or-claude-haiku-4-5"]
       - name: "openrouter/gpt-5-1"
         provider_model_id: "openai/gpt-5.1"
         aliases: ["gpt-5-1"]
