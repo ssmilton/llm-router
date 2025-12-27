@@ -21,7 +21,8 @@ class ProviderConfig(BaseModel):
     enabled: bool = True
     timeout: int = 60
     max_retries: int = 2
-    models: List[ModelConfig]
+    models: List[ModelConfig] = Field(default_factory=list)
+    auto_list_models: bool = False
 
 
 class ServerConfig(BaseModel):
